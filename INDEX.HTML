@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="index.css"></head>
+<body>
+    
+</body>
+</html>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">Icon Robotics</div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#careers">Careers</a></li>
+      </ul>
+
+      <button class="menu-btn" id="openSidebar" aria-label="Open Menu">
+        ☰
+      </button>
+    </nav>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <button class="close-btn" id="closeSidebar" aria-label="Close Menu">
+      ×
+    </button>
+
+    <h2>Menu</h2>
+
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#careers">Careers</a>
+    <a href="#" id="sidebarContact">Contact Us</a>
+  </aside>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Building Smart Robots for a Smarter Future</h1>
+
+      <p>
+        Icon Robotics designs modern robotic solutions for homes,
+        industries, security, education, and automation.
+      </p>
+
+      <button class="btn" id="openModal">
+        Contact Us
+      </button>
+    </div>
+
+    <div class="hero-image">
+      <img
+        src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=80"
+        alt="Advanced robotics technology"
+      >
+    </div>
+  </section>
+
+  <section class="gallery" id="products">
+    <h2>Our Products</h2>
+    <p>Explore some of our advanced robotic products.</p>
+
+    <div class="products">
+
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=900&q=80"
+          alt="Industrial Robot"
+        >
+        <h3>Industrial Robot</h3>
+        <p>
+          Automated robotic systems for factories and production lines.
+        </p>
+      </div>
+
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1516192518150-0d8fee5425e3?auto=format&fit=crop&w=900&q=80"
+          alt="AI Assistant Robot"
+        >
+        <h3>AI Assistant</h3>
+        <p>
+          A smart robot assistant designed to help with daily tasks.
+        </p>
+      </div>
+
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=900&q=80"
+          alt="Security Robot"
+        >
+        <h3>Security Robot</h3>
+        <p>
+          Autonomous robots for monitoring, patrol, and safety.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="careers" id="careers">
+    <h2>Careers</h2>
+
+    <p>
+      Join Icon Robotics and help build the future of intelligent machines.
+    </p>
+
+    <button class="btn" id="careerButton">
+      Apply Now
+    </button>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Icon Robotics. All Rights Reserved.</p>
+  </footer>
+
+  <div class="modal" id="contactModal">
+    <div class="modal-content">
+      <button
+        class="modal-close"
+        id="closeModal"
+        aria-label="Close Modal"
+      >
+        ×
+      </button>
+
+      <h2>Contact Icon Robotics</h2>
+
+      <form>
+        <input
+          type="text"
+          placeholder="Your Name"
+          required
+        >
+
+        <input
+          type="email"
+          placeholder="Your Email"
+          required
+        >
+
+        <textarea
+          placeholder="Your Message"
+          required
+        ></textarea>
+
+        <button type="submit" class="btn">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+
+</body>
+</html>
